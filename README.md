@@ -105,3 +105,11 @@ Pengguna dapat memasukkan data seperti jam belajar, tingkat kehadiran, dan nilai
 # Kesimpulan
 Proyek ini berhasil menerapkan konsep Machine Learning dalam memprediksi performa akademik mahasiswa serta mengintegrasikannya ke dalam aplikasi berbasis web menggunakan FastAPI.
 Melalui proyek ini, mahasiswa dapat memahami alur lengkap pengembangan sistem Machine Learning mulai dari pengolahan data, pelatihan model, hingga deployment sederhana.
+
+# untuk mengaktifkan .venv
+.venv\Scripts\activate
+atau
+.\.venv\Scripts\Activate.ps1
+
+# untuk mengaktifkan uvicorn
+uvicorn main:app --reload
